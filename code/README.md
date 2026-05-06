@@ -70,3 +70,14 @@ So it covers both the main-text MMLU-Pro results and the appendix law/engineerin
 That notebook depends on
 - `bootstrap_judge_main.py`
 - `bootstrap_judge_display.py`
+
+## Compute Resources
+
+The local analysis notebooks and simulations in this repository were run on a Lenovo ThinkPad P52 laptop with
+- CPU: Intel Xeon E-2176M (6 cores / 12 threads)
+- RAM: 62 GiB
+- OS: Ubuntu 24.04
+
+The simulation and bootstrap analysis code is CPU-only and should run on a standard laptop of similar class.
+
+The data-collection stages in `run_mmlu_pro.py` and `run_judge.py` use hosted model inference via OpenRouter. Reproducing those API-call stages therefore does not require local training or local model-serving hardware beyond ordinary client-side execution.
